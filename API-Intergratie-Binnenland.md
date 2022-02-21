@@ -14,13 +14,9 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
 
 ### Hoe werkt het momenteel?
 
-**[POST] Iemands huidige balans opvragen**
-```js
-{
-     userid:requested_userid
-}
-```
-``PATH``: ``/balance/post``
+**[GET] Iemands huidige balans opvragen**
+<br> ``PATH``: ``/balance/get?userid=requested_userid``
+
 
 **[POST] Geld van een specifieke rekening halen**
 ```js
