@@ -1,4 +1,4 @@
-### Hoe maak ik gebruik van jullie API als een ander land?
+## Hoe maak ik gebruik van jullie API als een ander land?
 Omdat wij de beveiliging van ons systeem voorop stellen, stellen wij een aantal verplichtingen bij het opvragen en versturen van data.
 <br>
 Door deze eisen moet ons systeem de volgende data ontvangen: 
