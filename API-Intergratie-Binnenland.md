@@ -20,7 +20,7 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
      userid:requested_userid
 }
 ```
-``PATH``: ``/balance``
+``PATH``: ``/balance/post``
 
 **[POST] Geld van een specifieke rekening halen**
 ```js
@@ -29,7 +29,7 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
      withdrawAmount:requested_withdrawAmount
 }
 ```
-``PATH``: ``/withdraw``
+``PATH``: ``/withdraw/post``
 
 **[POST] Geld aan een specifieke rekening toevoegen**
 ```js
@@ -38,10 +38,10 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
      depositAmount:requested_depositAmount
 }
 ```
-``PATH``: ``/deposit``
+``PATH``: ``/deposit/post``
 
 **[GET] Huidige transactie status opvragen**
-<br> ``PATH``: ``/state?transactionId=requested_transactionId``
+<br> ``PATH``: ``/state/get?transactionId=requested_transactionId``
 
 **[POST] Huidige transactie status veranderen**
 ```js
@@ -50,7 +50,7 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
      newState:requested_newState
 }
 ```
-``PATH``: ``/state``
+``PATH``: ``/state/post``
 
 ### APIs In development
 **[GET] Vraag GUI op**
