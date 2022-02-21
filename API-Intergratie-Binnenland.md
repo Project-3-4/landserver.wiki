@@ -52,6 +52,6 @@ Hoewel dit momenteel zo is, is er een aanwezige kans dat dit veranderd om de ver
 ```
 ``PATH``: ``/state``
 
-### In development
+### APIs In development
 **[GET] Vraag GUI op**
 <br> ``PATH``: ``/graphical``
