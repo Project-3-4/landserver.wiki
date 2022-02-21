@@ -5,8 +5,6 @@ Welkom op de wiki van de lanserver van Project 3/4.
 - [API Intergratie Binnenland](https://github.com/Project-3-4/landserver/wiki/API-Intergratie-Binnenland)
 
 ### Wat moet ik gebruiken?
-We hebben alles voor je op een rij gezet. 
-
 Als je:
 1) Een ander land bent
 2) Graag wil opnemen of storten vanuit onze bank
